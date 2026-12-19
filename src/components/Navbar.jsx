@@ -34,7 +34,7 @@ const Navbar = ({ activeSection }) => {
       <nav className="fixed inset-x-0 top-0 z-30 backdrop-blur-lg" aria-label="Main navigation">
         <div className="container mx-auto flex justify-between items-center px-5 py-2">
           {/* logo */}
-          <motion.p initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: 1.2, ease: "easeOut" }} className="text-2xl font-semibold">
+          <motion.p initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: 1.2, ease: "easeOut" }} className="text-xl font-semibold">
             Bayutrich
           </motion.p>
           {/* hamburger icons */}
@@ -44,7 +44,7 @@ const Navbar = ({ activeSection }) => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, delay: 1.2, ease: "easeOut" }}
-            className="rounded p-2 text-4xl"
+            className="rounded p-2 text-2xl"
             aria-label="Open menu"
             aria-expanded={open}
             aria-controls="responsive-menu"
@@ -71,9 +71,9 @@ const Navbar = ({ activeSection }) => {
           >
             <div className="container relative z-10 mx-auto flex items-center justify-between px-5 py-2">
               {/* modal logo */}
-              <p className="text-2xl font-semibold text-white">Bayutrich</p>
+              <p className="text-xl font-semibold text-white">Bayutrich</p>
               {/* close icons */}
-              <button ref={closeButtonRef} type="button" className="rounded p-2 text-4xl text-white" aria-label="Close menu" onClick={() => setOpen(false)}>
+              <button ref={closeButtonRef} type="button" className="rounded p-2 text-2xl text-white" aria-label="Close menu" onClick={() => setOpen(false)}>
                 <MdClose aria-hidden="true" />
               </button>
             </div>
