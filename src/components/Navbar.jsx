@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { MdClose, MdMenu } from "react-icons/md";
 import { NavbarMenu } from "../mockData/data";
 
-const Navbar = ({ activeSection }) => {
+const Navbar = ({ activeSection, onNavigate }) => {
   const [open, setOpen] = React.useState(false);
   const menuButtonRef = React.useRef(null);
   const closeButtonRef = React.useRef(null);
@@ -101,7 +101,8 @@ const Navbar = ({ activeSection }) => {
                     <motion.li key={item.id} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.28, delay: 0.08 + index * 0.06 }} className="text-center">
                       <a
                         href={item.link}
-                        onClick={() => {
+                        onClick={(event) => {
+                          if (onNavigate(item.link)) event.preventDefault();
                           restoreFocusOnCloseRef.current = false;
                           setOpen(false);
                         }}

@@ -174,7 +174,7 @@ const About = () => {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.2 }}
-                className="scrollbar-none relative grid h-[90dvh] w-full grid-cols-1 overflow-y-auto rounded-2xl bg-white shadow-2xl md:grid-cols-[2fr_3fr]"
+                className="scrollbar-none relative grid h-[80dvh] w-full grid-cols-1 overflow-y-auto rounded-2xl bg-white shadow-2xl md:grid-cols-[2fr_3fr]"
               >
                 <AnimatePresence mode="wait" initial={false} custom={modalSlideDirection}>
                   <motion.div
