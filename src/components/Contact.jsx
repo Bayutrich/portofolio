@@ -17,7 +17,7 @@ const textReveal = (delay) => ({
 
 const Contact = () => {
   return (
-    <section id="contact" aria-labelledby="contact-title" className="flex h-screen snap-start items-center px-6 py-24 md:h-screen md:py-0 md:pl-20 md:pr-8">
+    <section id="contact" aria-labelledby="contact-title" className="flex h-dvh snap-start items-center px-6 py-24 md:h-dvh md:py-0 md:pl-20 md:pr-8">
       {/* Hero Title & Content */}
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_20rem] md:gap-8 lg:grid-cols-[minmax(0,1fr)_28rem] lg:gap-16">
         <div className="order-2 text-center md:order-1 md:text-left">

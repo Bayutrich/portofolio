@@ -91,7 +91,7 @@ const About = () => {
   }, [isCertificateModalOpen]);
 
   return (
-    <section id="about" aria-labelledby="about-title" className="flex h-screen snap-start items-center px-6 py-24 md:h-screen md:py-0 md:px-20">
+    <section id="about" aria-labelledby="about-title" className="flex h-dvh snap-start items-center px-6 py-24 md:h-dvh md:py-0 md:px-20">
       {/* Hero title & Desc */}
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-3 md:grid-cols-[minmax(0,1fr)_20rem] md:gap-8 lg:grid-cols-[minmax(0,1fr)_28rem] lg:gap-16">
         <div className="order-2 text-center md:order-1 md:text-left">
@@ -174,7 +174,7 @@ const About = () => {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.2 }}
-                className="scrollbar-none relative grid h-[90vh] w-full grid-cols-1 overflow-y-auto rounded-2xl bg-white shadow-2xl md:grid-cols-[2fr_3fr]"
+                className="scrollbar-none relative grid h-[90dvh] w-full grid-cols-1 overflow-y-auto rounded-2xl bg-white shadow-2xl md:grid-cols-[2fr_3fr]"
               >
                 <AnimatePresence mode="wait" initial={false} custom={modalSlideDirection}>
                   <motion.div
@@ -187,7 +187,7 @@ const About = () => {
                     transition={{ duration: 0.3, ease: "easeOut" }}
                     className="col-span-full grid grid-cols-1 md:grid-cols-[2fr_3fr]"
                   >
-                    <img src={selectedCertificate.image} alt={selectedCertificate.title} className="order-1 max-h-[50vh] w-full bg-slate-100 object-contain p-2 md:order-2 sm:max-h-full md:h-full md:min-h-112" />
+                    <img src={selectedCertificate.image} alt={selectedCertificate.title} className="order-1 max-h-[50dvh] w-full bg-slate-100 object-contain p-2 md:order-2 sm:max-h-full md:h-full md:min-h-112" />
                     <div className="order-2 flex flex-col justify-center p-6 sm:p-8 md:order-1 md:p-10">
                       <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-slate-500">Sertifikat</p>
                       <h2 id="certificate-title" className="text-2xl font-bold leading-tight text-slate-900 sm:text-3xl">

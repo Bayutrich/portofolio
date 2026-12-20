@@ -67,7 +67,7 @@ const Navbar = ({ activeSection }) => {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.28 }}
             onClick={() => setOpen(false)}
-            className="fixed inset-0 z-50 h-screen bg-gray-800/85 backdrop-blur-sm"
+            className="fixed inset-0 z-50 h-dvh bg-gray-800/85 backdrop-blur-sm"
           >
             <div className="container relative z-10 mx-auto flex items-center justify-between px-5 py-2">
               {/* modal logo */}
