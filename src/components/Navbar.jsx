@@ -7,6 +7,7 @@ const Navbar = ({ activeSection }) => {
   const [open, setOpen] = React.useState(false);
   const menuButtonRef = React.useRef(null);
   const closeButtonRef = React.useRef(null);
+  const restoreFocusOnCloseRef = React.useRef(true);
 
   React.useEffect(() => {
     if (!open) return undefined;
@@ -24,7 +25,8 @@ const Navbar = ({ activeSection }) => {
     return () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", closeOnEscape);
-      menuButton?.focus();
+      if (restoreFocusOnCloseRef.current) menuButton?.focus();
+      restoreFocusOnCloseRef.current = true;
     };
   }, [open]);
 
@@ -99,7 +101,10 @@ const Navbar = ({ activeSection }) => {
                     <motion.li key={item.id} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.28, delay: 0.08 + index * 0.06 }} className="text-center">
                       <a
                         href={item.link}
-                        onClick={() => setOpen(false)}
+                        onClick={() => {
+                          restoreFocusOnCloseRef.current = false;
+                          setOpen(false);
+                        }}
                         aria-current={isActive ? "page" : undefined}
                         className={`text-2xl font-semibold transition-colors duration-300 hover:text-white focus-visible:text-white ${isActive ? "text-white" : "text-gray-400"}`}
                       >
