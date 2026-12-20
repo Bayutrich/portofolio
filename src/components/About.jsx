@@ -91,7 +91,7 @@ const About = () => {
   }, [isCertificateModalOpen]);
 
   return (
-    <section id="about" aria-labelledby="about-title" className="flex h-dvh snap-start items-center px-6 py-24 md:h-dvh md:py-0 md:px-20">
+    <section id="about" aria-labelledby="about-title" className="flex h-dvh snap-start items-center px-6 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
       {/* Hero title & Desc */}
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-3 md:grid-cols-[minmax(0,1fr)_20rem] md:gap-8 lg:grid-cols-[minmax(0,1fr)_28rem] lg:gap-16">
         <div className="order-2 text-center md:order-1 md:text-left">
@@ -127,7 +127,7 @@ const About = () => {
             <AnimatePresence mode="wait" initial={false} custom={slideDirection}>
               <motion.div key={activeCertificate.id} custom={slideDirection} variants={certificateSlide} initial="enter" animate="center" exit="exit" transition={{ duration: 0.3, ease: "easeOut" }}>
                 <img src={activeCertificate.image} alt={activeCertificate.title} className="aspect-7/5 w-full object-cover transition-transform motion-reduce:transition-none" />
-                <span className="block truncate px-4 py-2 text-sm font-semibold text-slate-700 sm:text-base">{activeCertificate.title}</span>
+                <span className="block truncate px-4 py-2 text-xs font-semibold uppercase text-slate-700 sm:text-base">{activeCertificate.title}</span>
               </motion.div>
             </AnimatePresence>
           </button>
@@ -190,7 +190,7 @@ const About = () => {
                     <img src={selectedCertificate.image} alt={selectedCertificate.title} className="order-1 max-h-[50dvh] w-full bg-slate-100 object-contain p-2 md:order-2 sm:max-h-full md:h-full md:min-h-112" />
                     <div className="order-2 flex flex-col justify-center p-6 sm:p-8 md:order-1 md:p-10">
                       <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-slate-500">Sertifikat</p>
-                      <h2 id="certificate-title" className="text-2xl font-bold leading-tight text-slate-900 sm:text-3xl">
+                      <h2 id="certificate-title" className="text-2xl font-bold leading-tight uppercase text-slate-900 sm:text-3xl">
                         {selectedCertificate.title}
                       </h2>
                       <p id="certificate-detail" className="mt-5 leading-7 text-slate-600">

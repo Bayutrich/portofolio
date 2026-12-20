@@ -11,9 +11,8 @@ export const Certificates = [
   {
     id: 1,
     title: "Intermediate Assistant Web Developer - KOMDIGI",
-    detail:
-      "Program pelatihan berbasis Standar Kompetensi Kerja Nasional Indonesia (SKKNI), peserta telah menyelesaikan materi modul pelatihan dan diharapkan mampu membangun dan mengelola aplikasi berbasis web sesuai dengan standar kompetensi kerja saat ini.",
-    materi: ["Memahami dasar HTML, CSS, dan JavaScript", "Memahami sistem CRUD dan database", "Mendeteksi dan memperbaiki kesalahan atau error", "Menggunakan library atau component pre-existing"],
+    detail: "Program pelatihan berbasis Standar Kompetensi Kerja Nasional Indonesia (SKKNI), fokus pelatihan ini yaitu membangunm, mengelola, dan melakukan pembaharuan aplikasi berbasis web sesuai dengan standar industri saat ini.",
+    materi: ["Memahami HTML, CSS, dan JavaScript", "Memahami sistem CRUD dan database", "Mendeteksi dan memperbaiki kesalahan / error", "Menggunakan library atau component pre-existing"],
     image: sertiffWebDev,
   },
   {

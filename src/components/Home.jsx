@@ -15,7 +15,7 @@ const textReveal = (delay) => ({
 
 const Home = () => {
   return (
-    <section id="home" aria-labelledby="home-title" className="flex h-dvh snap-start items-center px-6 md:pl-20 md:pr-8">
+    <section id="home" aria-labelledby="home-title" className="flex h-dvh snap-start items-center px-6 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
       {/* Hero Title & Content */}
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-10 lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-20">
         <div className="order-2 text-center md:order-2 md:text-left">
