@@ -112,7 +112,7 @@ const About = () => {
             transition: { delay: 0.6, duration: 0.5, ease: "easeOut" },
           }}
           viewport={{ once: false, amount: 0.6 }}
-          className="relative order-2 mx-auto w-full max-w-[17rem] py-2 sm:max-w-sm md:order-2"
+          className="relative order-2 mx-auto w-full max-w-68 py-2 sm:max-w-sm md:order-2"
         >
           <button
             ref={certificateButtonRef}
