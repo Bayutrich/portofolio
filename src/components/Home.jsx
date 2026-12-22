@@ -17,12 +17,12 @@ const Home = () => {
   return (
     <section id="home" aria-labelledby="home-title" className="flex h-dvh snap-start items-center px-6 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
       {/* Hero Title & Content */}
-      <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-10 lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-20">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-[20rem_minmax(0,1fr)] md:gap-10 lg:grid-cols-[25rem_minmax(0,1fr)] lg:gap-15">
         <div className="order-2 text-center md:order-2 md:text-left">
           <motion.p {...textReveal(0.3)} className=" text-sm tracking-[0.3em] text-slate-500">
             BAYU TRI CAHAYA
           </motion.p>
-          <motion.h1 {...textReveal(0.5)} id="home-title" className="mx-auto max-w-[18ch] text-3xl font-bold leading-tight text-gray-950 sm:text-4xl md:mx-0 md:max-w-none lg:text-5xl">
+          <motion.h1 {...textReveal(0.5)} id="home-title" className="mx-auto max-w-[18ch] text-3xl font-bold leading-tight text-slate-700 sm:text-4xl md:mx-0 md:max-w-none lg:text-5xl">
             Web Developer
           </motion.h1>
           <motion.p {...textReveal(0.7)} className="mx-auto mt-3 max-w-xl text-sm leading-6 tracking-wide text-slate-500 sm:text-base md:mx-0">

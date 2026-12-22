@@ -55,13 +55,13 @@ const Work = () => {
   };
 
   return (
-    <section id="work" aria-labelledby="work-title" className="flex h-dvh snap-start items-center px-6 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
+    <section id="work" aria-labelledby="work-title" className="flex h-dvh snap-start items-center px-10 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
       <div className="mx-auto w-full max-w-6xl">
-        <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }} viewport={{ once: false, amount: 0.3 }} className="mb-7 text-center md:mb-8 md:text-left">
-          <h1 id="work-title" className="text-3xl font-bold leading-tight text-gray-950 sm:text-4xl">
-            Selected Works
+        <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }} viewport={{ once: false, amount: 0.3 }} className="mb-3 text-center md:mb-8 md:text-left">
+          <h1 id="work-title" className="text-3xl font-bold leading-tight text-slate-800 sm:text-4xl">
+            Rencent Projects
           </h1>
-          <p className="mt-2 text-sm leading-6 text-slate-500 sm:text-base">Beberapa proyek pilihan yang pernah saya kerjakan.</p>
+          <p className="mt-1 text-sm leading-6 text-slate-500 sm:text-base">Beberapa proyek yang saya kerjakan.</p>
         </motion.div>
 
         <div className="hidden grid-cols-3 gap-5 md:grid lg:gap-6">
@@ -82,7 +82,7 @@ const Work = () => {
             type="button"
             onClick={showPreviousProject}
             aria-label="Proyek sebelumnya"
-            className="absolute left-0 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-700 p-2.5 text-2xl text-white shadow-lg transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-700"
+            className="absolute left-0 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-700/69 p-2 text-xl text-white/70 hover:text-white shadow-lg transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-700 duration-300"
           >
             <MdOutlineKeyboardDoubleArrowLeft aria-hidden="true" />
           </button>
@@ -90,11 +90,11 @@ const Work = () => {
             type="button"
             onClick={showNextProject}
             aria-label="Proyek berikutnya"
-            className="absolute right-0 top-1/2 z-10 -translate-y-1/2 translate-x-1/2 rounded-full bg-slate-700 p-2.5 text-2xl text-white shadow-lg transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-700"
+            className="absolute right-0 top-1/2 z-10 -translate-y-1/2 translate-x-1/2 rounded-full bg-slate-700/60 p-2 text-xl text-white/70 hover:text-white shadow-lg transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-700 duration-300"
           >
             <MdOutlineKeyboardDoubleArrowRight aria-hidden="true" />
           </button>
-          <p className="mt-4 text-center text-sm font-medium text-slate-500" aria-live="polite">
+          <p className="mt-3 text-center text-sm font-medium text-slate-500" aria-live="polite">
             {activeProjectIndex + 1} / {projects.length}
           </p>
         </div>

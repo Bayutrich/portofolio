@@ -40,7 +40,7 @@ const Contact = () => {
               <IoLogoWhatsapp />
             </a>
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=bayutricha@gmail.com"
+              href="mailto:bayutricha@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-slate-700 px-3 py-3 border-2 border-slate-700 text-2xl font-medium text-white shadow-md transition-colors hover:bg-gray-100 hover:text-slate-700 focus-visible:bg-slate-700 focus-visible:text-white"

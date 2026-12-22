@@ -34,7 +34,7 @@ const Navbar = ({ activeSection, onNavigate }) => {
     <>
       {/* ----- navigation section ----- */}
       <nav className="fixed inset-x-0 top-0 z-30 backdrop-blur-lg" aria-label="Main navigation">
-        <div className="container mx-auto flex justify-between items-center px-5 py-2">
+        <div className="mx-auto flex justify-between items-center px-5 py-2 md:px-10 lg:px-20">
           {/* logo */}
           <motion.p initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: 1.2, ease: "easeOut" }} className="text-xl font-semibold">
             Bayutrich
@@ -71,7 +71,7 @@ const Navbar = ({ activeSection, onNavigate }) => {
             onClick={() => setOpen(false)}
             className="fixed inset-0 z-50 h-dvh bg-gray-800/85 backdrop-blur-sm"
           >
-            <div className="container relative z-10 mx-auto flex items-center justify-between px-5 py-2">
+            <div className="relative z-10 mx-auto flex items-center justify-between px-5 py-2 md:px-10 lg:px-20">
               {/* modal logo */}
               <p className="text-xl font-semibold text-white">Bayutrich</p>
               {/* close icons */}
