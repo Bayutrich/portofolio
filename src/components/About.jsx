@@ -91,7 +91,7 @@ const About = () => {
   }, [isCertificateModalOpen]);
 
   return (
-    <section id="about" aria-labelledby="about-title" className="flex h-dvh snap-start items-center px-6 py-16 sm:px-15 sm:py-10 md:px-20 md:py-16 lg:px-30 [@media(max-height:44rem)]:py-4">
+    <section id="about" aria-labelledby="about-title" className="flex h-dvh items-center px-6 py-16 sm:px-15 sm:py-10 md:px-20 md:py-16 lg:px-30 [@media(max-height:44rem)]:py-4">
       {/* Hero title & Desc */}
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_20rem] md:gap-10 lg:grid-cols-[minmax(0,1fr)_25rem] lg:gap-15">
         <div className="order-2 text-center md:order-1 md:text-left">

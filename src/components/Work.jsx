@@ -55,7 +55,7 @@ const Work = () => {
   };
 
   return (
-    <section id="work" aria-labelledby="work-title" className="flex h-dvh snap-start items-center px-10 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
+    <section id="work" aria-labelledby="work-title" className="flex h-dvh items-center px-10 py-16 sm:px-8 sm:py-20 md:px-12 md:py-16 lg:px-20 [@media(max-height:44rem)]:py-4">
       <div className="mx-auto w-full max-w-6xl">
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }} viewport={{ once: false, amount: 0.3 }} className="mb-3 text-center md:mb-8 md:text-left">
           <h1 id="work-title" className="text-3xl font-bold leading-tight text-slate-800 sm:text-4xl">
